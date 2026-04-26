@@ -1,0 +1,17 @@
+# Firebase secrets
+*.json
+
+# Environment files
+.env
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.env/
+
+# Node (if any)
+node_modules/
